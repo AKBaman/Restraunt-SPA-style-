@@ -65,7 +65,10 @@ This project demonstrates **modern front-end practices** using **vanilla JavaScr
 
 ### Prerequisites  
 - Modern web browser (Chrome, Firefox, Safari, Edge).  
-- (Optional) Local server for better dev experience (`Live Server` in VS Code or `http-server`).  
+- (Optional) Local server for better dev experience (`Live Server` in VS Code or `http-server`).
+
+## Live on 
+- **LiveLink :** [Elan Bestro](https://akbaman.github.io/Restraunt-SPA-style-/)
 
 ### Installation  
 ```bash
